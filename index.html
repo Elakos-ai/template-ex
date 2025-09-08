@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Галерея</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🌐</div>
+    <nav>
+      <a href="#">Фото</a>
+      <a href="#">Видео</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="goose.jpg" alt="Фон" class="background" />
+    <div class="search-box">
+      <input type="text" placeholder="Поиск..." />
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery"></section>
+
+  <div class="pagination">
+    <button class="arrow">←</button>
+    <button class="page active">1</button>
+    <button class="page">2</button>
+    <button class="page">3</button>
+    <button class="page">4</button>
+    <button class="arrow">→</button>
+  </div>
+
+  <footer>
+    <p>© 2025 Все права защищены</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
